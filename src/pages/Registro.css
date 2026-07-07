@@ -1,0 +1,100 @@
+/* ============================================
+   REGISTRO.CSS
+   Estilos para la página de nuevo registro
+   ============================================ */
+
+/* Contenedor principal — limita el ancho y centra la página */
+.registro-container {
+  max-width: 750px;
+  margin: 0 auto; /* centra horizontalmente */
+  padding: 10px;
+}
+
+/* Título de la página con línea azul a la izquierda */
+.registro-titulo {
+  font-size: 1.6rem;
+  margin-bottom: 24px;
+  color: #1a2744;
+  border-left: 4px solid #1565c0; /* línea azul decorativa */
+  padding-left: 12px;
+}
+
+/* El form apila las secciones en columna con espacio entre ellas */
+.registro-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* ── NOTA: .registro-seccion y .registro-campos se movieron a
+   SeccionFormulario.css porque ahora son parte de ese componente ── */
+
+/* Los textarea y elementos con .campo-completo ocupan las 2 columnas del grid */
+.registro-campos textarea,
+.registro-campos .campo-completo {
+  grid-column: span 2;
+}
+
+/* Estilo global para todos los labels del formulario */
+label {
+  font-weight: 600;
+  font-size: 0.85rem;
+  color: #444;
+  margin-bottom: 2px;
+}
+
+/* Estilo global para inputs, selects y textareas */
+input,
+select,
+textarea {
+  padding: 10px 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  width: 100%;
+  background-color: #fafafa; /* gris muy suave para que se vea el campo */
+  transition: border-color 0.2s; /* animación suave al hacer focus */
+}
+
+/* Cuando el usuario hace click en un campo, el borde se pone azul */
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none; /* saca el borde verde/azul default del navegador */
+  border-color: #1565c0;
+  background-color: white;
+}
+
+/* Campos deshabilitados — como el código de dispositivo y el estado */
+/* Se ven en azul clarito para indicar que son generados automáticamente */
+.input-disabled {
+  background-color: #eef2ff;
+  color: #1565c0;
+  font-weight: bold;
+  cursor: not-allowed; /* cursor de "no se puede editar" */
+  border-color: #c0d0f0;
+}
+
+/* Botón de guardar */
+.registro-btn {
+  padding: 14px;
+  background-color: #1565c0;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  /* transición para el hover y el click */
+  transition: background-color 0.2s, transform 0.1s;
+}
+
+/* Al pasar el mouse, el botón se pone más oscuro */
+.registro-btn:hover {
+  background-color: #1a2744;
+}
+
+/* Al hacer click, el botón se achica un poco para simular que se presiona */
+.registro-btn:active {
+  transform: scale(0.98);
+}

@@ -8,15 +8,6 @@
   height: 70px;
 }
 
-.header-logo h1 {
-  font-size: 1.5rem;
-  color: white;
-}
-
-.header-logo h1 span {
-  color: #e63946;
-}
-
 .header-usuario {
   display: flex;
   align-items: center;
@@ -26,4 +17,10 @@
 
 .header-avatar {
   font-size: 1.5rem;
+}
+
+.header-img {
+  height: 80px;
+  object-fit: contain;
+  
 }

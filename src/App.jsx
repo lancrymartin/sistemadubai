@@ -1,7 +1,7 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Layout from "./layout/Layout";
 
-// Páginas (las creamos vacías por ahora, después las llenamos)
+// Páginas  
 import Inicio from "./pages/Inicio";
 import Registro from "./pages/Registro";
 import Dispositivo from "./pages/Dispositivo";

@@ -1,11 +1,12 @@
 import { NavLink } from "react-router-dom";
+import logo from "../assets/logos/logo-completo.png" ;
 import "./Header.css";
 
 function Header() {
   return (
     <header className="header">
       <div className="header-logo">
-        <h1>Dubai <span>Gaming</span></h1>
+        <img src={logo} alt="Logo" className="header-img" />
       </div>
 
       <div className="header-usuario">
