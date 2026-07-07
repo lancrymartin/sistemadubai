@@ -1,12 +1,11 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Layout from "./layout/Layout";
-
-// Páginas  
 import Inicio from "./pages/Inicio";
 import Registro from "./pages/Registro";
 import Dispositivo from "./pages/Dispositivo";
 import Historial from "./pages/Historial";
 import Insumos from "./pages/Insumos";
+import NotFound from "./pages/NotFound";
 
 function App() {
   return (
@@ -19,6 +18,9 @@ function App() {
           <Route path="historial" element={<Historial />} />
           <Route path="insumos" element={<Insumos />} />
         </Route>
+
+        {/* El * significa "cualquier ruta que no coincida con las de arriba" */}
+        <Route path="*" element={<NotFound />} />
       </Routes>
     </BrowserRouter>
   );

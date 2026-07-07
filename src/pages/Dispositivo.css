@@ -1,0 +1,114 @@
+.dispositivo-container {
+  max-width: 750px;
+  margin: 0 auto;
+  padding: 10px;
+}
+
+.dispositivo-titulo {
+  font-size: 1.6rem;
+  margin-bottom: 24px;
+  color: #1a2744;
+  border-left: 4px solid #1565c0;
+  padding-left: 12px;
+}
+
+/* Buscador */
+.dispositivo-buscador {
+  position: relative;
+  margin-bottom: 24px;
+}
+
+.dispositivo-input {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 1rem;
+  background-color: white;
+  transition: border-color 0.2s;
+}
+
+.dispositivo-input:focus {
+  outline: none;
+  border-color: #1565c0;
+}
+
+/* Lista de resultados debajo del input */
+.dispositivo-resultados {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  list-style: none;
+  z-index: 10;
+  overflow: hidden;
+}
+
+.dispositivo-resultado-item {
+  padding: 12px 16px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  border-bottom: 1px solid #eee;
+  transition: background-color 0.2s;
+}
+
+.dispositivo-resultado-item:hover {
+  background-color: #f0f4ff;
+}
+
+.dispositivo-resultado-item:last-child {
+  border-bottom: none;
+}
+
+.resultado-codigo {
+  font-weight: 700;
+  color: #1565c0;
+  font-size: 0.85rem;
+}
+
+.dispositivo-no-resultado {
+  color: #666;
+  margin-top: 8px;
+  font-size: 0.9rem;
+}
+
+/* Formulario de ficha */
+.dispositivo-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.dispositivo-btn {
+  padding: 14px;
+  background-color: #1565c0;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.1s;
+}
+
+.dispositivo-btn:hover {
+  background-color: #1a2744;
+}
+
+.dispositivo-btn:active {
+  transform: scale(0.98);
+}
+
+.input-disabled {
+  background-color: #eef2ff;
+  color: #1565c0;
+  font-weight: bold;
+  cursor: not-allowed;
+  border-color: #c0d0f0;
+}

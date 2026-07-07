@@ -1,0 +1,54 @@
+{
+  "registros": [
+    {
+      "dni": "23178283",
+      "nombre": "Martín Ariel",
+      "telefono": "01158311026",
+      "email": "lancrymartin@gmail.com",
+      "tipo": "PC",
+      "marca": "Philips",
+      "modelo": "aaa",
+      "servicio": "Formateo",
+      "descripcion": "asdasd",
+      "estado": "Pendiente",
+      "codigoDispositivo": "PC0010726",
+      "id": "Hqou2fHsKcU"
+    },
+    {
+      "dni": "12345678",
+      "nombre": "Nacho Bravo",
+      "telefono": "1123242546",
+      "email": "nachocapopro@gmail.com",
+      "tipo": "Notebook",
+      "marca": "Lenovo",
+      "modelo": "ThinkPad1",
+      "servicio": "Reparación",
+      "descripcion": "se rompio la pantalla",
+      "estado": "Finalizado",
+      "codigoDispositivo": "NB0020726",
+      "id": "7y29yGLcXYs",
+      "microprocesador": "Ryzen 7 5700g",
+      "ram": "16gb",
+      "almacenamiento": "1tb",
+      "detalles": "le faltan tornillos",
+      "trabajoRealizado": "se arreglo"
+    },
+    {
+      "dni": "402555386",
+      "nombre": "Nicolas Andrada",
+      "telefono": "1145468575",
+      "email": "nicoproprofe@gmail.com",
+      "tipo": "PC",
+      "marca": "Marca",
+      "modelo": "MOdel",
+      "servicio": "Reparación",
+      "descripcion": "No da imagen\n",
+      "estado": "Pendiente",
+      "codigoDispositivo": "PC0030726",
+      "id": "dqygyVhJDss"
+    }
+  ],
+  "clientes": [],
+  "insumos": [],
+  "$schema": "./node_modules/json-server/schema.json"
+}

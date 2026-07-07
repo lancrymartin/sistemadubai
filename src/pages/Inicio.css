@@ -1,0 +1,172 @@
+.inicio-container {
+  padding: 10px;
+}
+
+.inicio-titulo {
+  font-size: 1.6rem;
+  margin-bottom: 24px;
+  color: #1a2744;
+  border-left: 4px solid #1565c0;
+  padding-left: 12px;
+}
+
+.inicio-cargando {
+  color: #666;
+  padding: 20px;
+}
+
+/* Tarjetas de resumen */
+.inicio-cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.card {
+  background-color: white;
+  border-radius: 10px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border-top: 4px solid transparent;
+}
+
+.card-numero {
+  font-size: 2.5rem;
+  font-weight: 900;
+  line-height: 1;
+}
+
+.card-label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #666;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.card-total {
+  border-top-color: #1565c0;
+}
+.card-total .card-numero {
+  color: #1565c0;
+}
+
+.card-pendiente {
+  border-top-color: #f59e0b;
+}
+.card-pendiente .card-numero {
+  color: #f59e0b;
+}
+
+.card-espera {
+  border-top-color: #3b82f6;
+}
+.card-espera .card-numero {
+  color: #3b82f6;
+}
+
+.card-finalizado {
+  border-top-color: #22c55e;
+}
+.card-finalizado .card-numero {
+  color: #22c55e;
+}
+
+/* Grid de secciones */
+.inicio-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.inicio-seccion {
+  background-color: white;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.seccion-titulo {
+  font-size: 1rem;
+  color: #1a2744;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border-bottom: 2px solid #1565c0;
+  padding-bottom: 8px;
+  margin-bottom: 16px;
+}
+
+.inicio-vacio {
+  color: #888;
+  font-size: 0.9rem;
+}
+
+/* Lista de registros */
+.inicio-lista {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.inicio-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 12px;
+  border-radius: 8px;
+  background-color: #f8faff;
+  border: 1px solid #e8eef8;
+}
+
+.item-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.item-codigo {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #1565c0;
+}
+
+.item-nombre {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #1a2744;
+}
+
+.item-detalle {
+  font-size: 0.82rem;
+  color: #888;
+}
+
+/* Badge de estado */
+.estado {
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.estado-pendiente {
+  background-color: #fff3cd;
+  color: #856404;
+}
+
+.estado-en-espera {
+  background-color: #cce5ff;
+  color: #004085;
+}
+
+.estado-finalizado {
+  background-color: #d4edda;
+  color: #155724;
+}
